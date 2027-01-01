@@ -2,12 +2,12 @@
 
 
 # 💫 About Me:
-- 🔭 Aspiring Python Full Stack Developer | Commerce Graduate | Trained in Python, Django, HTML, CSS & Java | Eager to Build Real-World Applications.<br>- 📫 How to reach me: ... sowmyapantham@gmail.com
+- 🔭 Aspiring Python Full Stack Developer | Commerce Graduate | Trained in Python, Django, HTML, CSS & Java | Eager to Build Real-World Applications.<br>- 📫 How to reach me: ... panthamsowmya2109@gmail.com
 
 
 
 ## 🌐 Socials:
-<a href="https://www.linkedin.com/in/vasu-kumar-palani/"><img align="left" alt="akd's Linkdein" width="100px" src="https://img.shields.io/badge/Linkedin-0A66C2?style=for-the-badge&logo=Linkedin&logoColor=white"/></a><a href="https://www.instagram.com/vasu_kumar_palani/"><img align="left" alt="akd's Instagram" width="100px" src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white"/></a><a href="https://twitter.com/Vasu_kumar3"><img align="left" alt="akd's Twitter" width="100px" src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white"/>
+<a href="https://www.linkedin.com/in/sowmya-pantham-7b3977250/"><img align="left" alt="akd's Linkdein" width="100px" src="https://img.shields.io/badge/Linkedin-0A66C2?style=for-the-badge&logo=Linkedin&logoColor=white"/></a><a href="https://www.instagram.com/"><img align="left" alt="akd's Instagram" width="100px" src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white"/></a><a href="https://twitter.com/"><img align="left" alt="akd's Twitter" width="100px" src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white"/>
 </a>
 <br><br>
 
